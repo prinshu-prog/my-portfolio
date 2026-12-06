@@ -1,32 +1,79 @@
-# React + TypeScript + Vite
+# My Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio showcasing my journey as a developer, the projects I've built, the technologies I work with, and the things I'm learning along the way.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** [View My Portfolio](https://my-portfolio-ten-topaz-67.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+I'm a Computer Science student passionate about software development, problem-solving, and building projects that solve real-world problems.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio brings together my projects, technical skills, and development journey in one place.
 
-## Expanding the Oxlint configuration
+## Featured Projects
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+### 1. Nabz
+An AI-powered lab report prioritization platform designed to help doctors identify reports that may require urgent attention.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### 2. OotaPass
+A surplus food redistribution platform connecting food donors with nearby communities to reduce food waste and improve food accessibility.
+
+## Tech Stack
+
+- React
+- TypeScript
+- Vite
+- GSAP
+- Lenis
+- Three.js
+- React Three Fiber
+
+## Features
+
+- Personal introduction and About section
+- Interactive project showcase
+- Technical skills section
+- Smooth scrolling and animations
+- Contact section
+- Responsive portfolio experience
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/prinshu-prog/my-portfolio.git
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Navigate into the project:
+
+```bash
+cd my-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Connect With Me
+
+- GitHub: https://github.com/prinshu-prog
+- Portfolio: https://my-portfolio-ten-topaz-67.vercel.app/
+
+---
+
+Built with curiosity, creativity, and a lot of coffee ☕
