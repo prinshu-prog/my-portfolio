@@ -224,9 +224,10 @@ gsap.fromTo(
 
   return (
     <main ref={mainRef}>
+      <a className="skip-link" href="#about">Skip to main content</a>
       <div className="scroll-progress" aria-hidden="true" />
 
-      <nav className="navbar">
+      <nav className="navbar" aria-label="Main navigation">
         <a href="#home" className="nav-logo">
          PRG
         </a>
